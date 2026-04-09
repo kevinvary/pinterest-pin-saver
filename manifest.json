@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Pinterest Pin Saver",
+  "version": "1.0.0",
+  "description": "Guarda pins de Pinterest asignados a modelos",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.pinterest.com/*", "https://pin.it/*"],
+      "js": ["content.js"],
+      "css": ["panel.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
